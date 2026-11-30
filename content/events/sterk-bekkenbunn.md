@@ -21,6 +21,6 @@ Du kan velge å ha en individuell introtime før oppstart slik at jeg kan bli li
 
 🌸 10 gruppetreninger (NB! ikke trening i uke 3)
 
-🌸 Minimum 3 maksimum 7 deltakere.
+🌸 Maks 7 deltakere
 
 Ta kontakt for påmelding, introtime eller en uforpliktende prat! Velkommen 🌸
