@@ -1,5 +1,6 @@
 ---
 title: Fysiopilates KVELD (drop-in) vårsemester 2027
+image: /uploads/istockphoto-465050364-612x612.jpg
 date: 2027-01-06T11:16:36.331Z
 endDate: 2027-06-16T10:16:43.924Z
 host: Hilde Stenqvist
@@ -16,6 +17,6 @@ I Fysiopilates jobber vi med balansert muskelbruk rundt skuldre, rygg og nakke. 
 
 🌸 drop-in 200 kr/ 5 klipp 850 kr/ 10 klipp 1500 kr 🌸
 
-Anbefaler at du har en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg! 
+Anbefaler at du har en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg!
 
 Ta kontakt for introtime eller en uforpliktende prat! Velkommen 🌸
