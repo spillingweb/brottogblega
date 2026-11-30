@@ -15,7 +15,7 @@ Strever du med å holde igjen en fis, eller tisser du på deg når du nyser elle
 
 Den gode nyheten er at du kan gjøre noe med det! Det er sterke bevis for at styrketrening av bekkenbunnen både forebygger og behandler problemer med ufrivillig lekkasje og underlivsprolaps.
 
-Vi gjør styrketrening for bekkenbunnen i hver økt og du vil bli kjent med grunnprinsippene for fysiopilates - vi bygger gradvis på med nye øvelser for hele kroppen.
+Vi gjør styrketrening for bekkenbunnen i hver økt og du vil bli kjent med grunnprinsippene for fysiopilates - og vi bygger gradvis på med nye øvelser for hele kroppen.
 
 Du kan velge å ha en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg!
 
