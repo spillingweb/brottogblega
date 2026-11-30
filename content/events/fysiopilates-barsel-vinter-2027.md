@@ -1,5 +1,6 @@
 ---
 title: Fysiopilates BARSEL (drop-in) vårsemester 2027
+image: /uploads/istockphoto-1217096602-612x612.jpg
 date: 2027-01-06T11:23:28.196Z
 endDate: 2027-06-16T10:23:35.854Z
 host: Hilde Stenqvist
@@ -16,6 +17,6 @@ I fysiopilates BARSEL gjør vi tilpassede øvelser for å komme i form etter fø
 
 🌸 drop-in 200 kr/ 5 klipp 850 kr/ 10 klipp 1500 kr 🌸
 
-Anbefaler at du har en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg! 
+Anbefaler at du har en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg!
 
 Ta kontakt for introtime eller en uforpliktende prat! Velkommen 🌸
