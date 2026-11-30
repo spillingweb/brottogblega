@@ -1,8 +1,8 @@
 ---
 title: Sterk BEKKENBUNN (kveld) vinter 2027
 image: /uploads/strong-ladies-(1).jpg
-date: 2027-01-07T12:30:26.009Z
-endDate: 2027-03-18T12:30:36.608Z
+date: 2027-01-04T12:30:26.009Z
+endDate: 2027-03-15T12:30:36.608Z
 host: Hilde Stenqvist
 time: 19.00-20.00
 location: 'Brott & Blega Helse, Feviktoppen 19'
@@ -17,7 +17,7 @@ Den gode nyheten er at du kan gjøre noe med det! Det er overveldende bevis for 
 
 Vi møtes 10 ganger i gruppe (NB! ikke trening i uke 3). De første gangene bruker vi god tid på å bli kjent med øvelser for bekkenbunnen og grunnleggende fysiopilates. Vi gjør styrketrening for bekkenbunnen i hver økt og bygger på med nye øvelser for hele kroppen.
 
-Du kan velge å ha en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg! 
+Du kan velge å ha en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg!
 
 🌸 Minimum 3 maksimum 7 deltakere.
 
