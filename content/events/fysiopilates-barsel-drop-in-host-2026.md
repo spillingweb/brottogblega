@@ -13,7 +13,7 @@ price: '150'
 
 Gratulerer - du har fått en baby!!! I graviditet og etter fødsel skjer det store forandringer både i kroppen og i livet ditt – og det er ikke småtterier!
 
-I fysiopilates BARSEL gjør vi tilpassede øvelser for å komme i form etter fødsel. Det viktigste er at du gjør noe bra for deg og baby, i deres tempo. Vi gjør øvelser for hele kroppen og styrketrening for bekkenbunnen i hver økt, og du får tips til ergonomi og motorisk utvikling for deg og baby. Ledet av instruktør med spesialkompetanse i barnefysioterapi og kvinnehelse.
+I fysiopilates BARSEL gjør vi tilpassede øvelser for å komme i form etter fødsel. Det viktigste er at du gjør noe bra for deg og baby, i deres tempo. Vi gjør øvelser for hele kroppen og styrketrening for bekkenbunnen i hver økt. I tillegg får du tips til ergonomi og motorisk utvikling for deg og baby. Ledet av instruktør med spesialkompetanse i barnefysioterapi og kvinnehelse.
 
 🌸 I november og desember koster drop-in kun 150 kr 🌸
 
