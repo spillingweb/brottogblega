@@ -15,7 +15,7 @@ price: drop-in 200 kr/ 5 klipp 850 kr/ 10 klipp 1500 kr
 
 I Fysiopilates jobber vi med balansert muskelbruk rundt skuldre, rygg og nakke. I tillegg fokuserer vi på god holdning, bevegelighet, pust, balanse og avspenning. Drop-in KVELD er en rolig time hvor du får innføring i grunnprinsippene i fysiopilates, og det gis god plass til løsgjørende øvelser og avspenning. Passer for de aller fleste - uansett utgangspunkt!
 
-🌸 drop-in 200 kr/ 5 klipp 850 kr/ 10 klipp 1500 kr 🌸
+🌸 drop-in 200 kr/ 5 klipp 850 kr/ 10 klipp 1500 kr 🌸 (NB! ikke trening i uke 3)
 
 Anbefaler at du har en individuell introtime før oppstart slik at jeg kan bli litt kjent med deg, eventuelle plager og mål for trening - da kan jeg nemlig tilpasse timen enda bedre for deg!
 
