@@ -24,5 +24,3 @@ Du kan velge å ha en individuell introtime før oppstart slik at jeg kan bli li
 🌸 Minimum 3 maksimum 7 deltakere.
 
 Ta kontakt for påmelding, introtime eller en uforpliktende prat! Velkommen 🌸
-
-OBS! Oppstartsdato ikke helt bekreftet enda!!! Oppdaterer her når det er i boks, blir mandager eller torsdager!! OBS!!!
