@@ -17,6 +17,6 @@ I GRAVID-timene gir jeg deg kunnskap og trygge øvelser som er tilpasset den gra
 
 I Fysiopilates jobber vi med balansert muskelbruk rundt skuldre, rygg og nakke. I tillegg fokuserer vi på kroppsholdning, bevegelighet, pust, balanse og avspenning.
 
-Den første gangen er en individuell time slik at jeg kan bli kjent med deg og eventuelle plager. I tillegg vil jeg lære deg om bekkenbunnens funksjon og hvordan du trener bekkenbunnsmuskulaturen. Deretter treffes vi 8 onsdager til gruppetime. Maks 7 deltakere
+Den første gangen er en individuell time slik at jeg kan bli kjent med deg og eventuelle plager. I tillegg vil jeg lære deg om bekkenbunnens funksjon og hvordan du trener bekkenbunnsmuskulaturen. Deretter treffes vi 8 onsdager til gruppetime. Maks 7 deltakere.
 
 Ta kontakt for påmelding, eller en uforpliktende prat! Velkommen 🌸
