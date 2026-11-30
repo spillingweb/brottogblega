@@ -19,6 +19,10 @@ I Fysiopilates jobber vi med balansert muskelbruk rundt skuldre, rygg og nakke. 
 
 Den første gangen er en individuell time slik at jeg kan bli kjent med deg og eventuelle plager. I tillegg vil jeg lære deg om bekkenbunnens funksjon og hvordan du trener bekkenbunnsmuskulaturen. Deretter treffes vi 8 onsdager til gruppetime.
 
-🌸 Minimum 3 maksimum 7 deltakere.
+🌸1 individuell time
+
+🌸 8 gruppetimer
+
+🌸 maks 7 deltakere
 
 Ta kontakt for påmelding, eller en uforpliktende prat! Velkommen 🌸
